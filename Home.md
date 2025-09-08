@@ -22,4 +22,4 @@ Size IV – used by credit card imprinters
 More Information
 
 For technical details and downloads, visit:
-https://www.barcodesoft.com/en/ocr-font/ocr-a-font
+https://www.barcodesoft.com/en/ocr-font/ocr-b-font
